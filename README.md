@@ -24,12 +24,12 @@ Based in Austria, working globally. German C2 · English C2 · Spanish (native) 
 
 ## Tech Stack
 
-**AI-assisted development:** Claude Code · agentic workflows · spec-driven tasks · code review of agent output
-**Backend:** PHP 8 · Laravel (Eloquent, Jobs, Queues, Scheduling, Nova) · MySQL · REST APIs · PHPUnit
-**Integration:** CSV / XML / JSON data mapping · WMS connectivity · FTP automation · Webhooks
-**DevOps:** Linux · Bash · SSH · Git · GitHub Actions (CI/CD) · Docker · Supervisor · Cloudflare
-**Frontend:** JavaScript · AJAX · HTML5 · CSS3 · Tailwind CSS · Vite
-**Other:** Python · Django · Google Apps Script
+- **AI-assisted development:** Claude Code · agentic workflows · spec-driven tasks · code review of agent output
+- **Backend:** PHP 8 · Laravel (Eloquent, Jobs, Queues, Scheduling, Nova) · MySQL · REST APIs · PHPUnit
+- **Integration:** CSV / XML / JSON data mapping · WMS connectivity · FTP automation · Webhooks
+- **DevOps:** Linux · Bash · SSH · Git · GitHub Actions (CI/CD) · Docker · Supervisor · Cloudflare
+- **Frontend:** JavaScript · AJAX · HTML5 · CSS3 · Tailwind CSS · Vite
+- **Other:** Python · Django · Google Apps Script
 
 ---
 
